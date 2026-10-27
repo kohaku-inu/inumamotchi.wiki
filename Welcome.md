@@ -4,10 +4,10 @@ Every good boy knows how to take care of his human!
 ## Introduction
 Inspired by the classic Tamagotchi (Literal translation: "Egg watch". tamago "egg", uotchi "watch") released by Bandai in 1996.
 
-Inumamotchi (Guarding dog. inu "dog", "mamo" shortcut for the verb "to gaurd" plus the wink to the inspiration), you will take the role of a dog taking care of his owner from the dog's view and understanding which could lead for cheeky misunderstandings between them and even learn more about the owner.
+Inumamotchi (Guarding dog. inu "dog", "mamo" shortcut for the verb "to gaurd" plus the wink to the inspiration), is 2D isometric game that have you taking the role of a dog taking care of his owner from the dog's view and understanding which could lead for cheeky misunderstandings between them and even learn more about the owner.
 
 
-***
+## Core Concepts
 1. It is a single player game that intended for every age, skill and your gamer exp level.
 2. The goal of the game is for you, the dog, to fulfil your tasks directed by your doggy instincts instructing the player and unpredictable events marked on the screen.
 3. - At the start of the game the player sees a shot of a bed, the dog jumps once and the owner groans, prompt instruction to jump again. As the owner waking and sits up you will get a brief pet from him and a smile, then the UI showing "Day 1"
@@ -24,5 +24,16 @@ Inumamotchi (Guarding dog. inu "dog", "mamo" shortcut for the verb "to gaurd" pl
    - The dog's resources regenerate reliably, the owner's do not and dependent on the player. It will be shown 3 by visible meters and the rest by the dog's body behaviour.
 
 6. conflicts will be between the player and the environment.
-7. It will be inside a house, the design is to have a detailed background photo for a couple of screen depending on the places in the house.
-8. The outcome will depend on the attention of the player, and the day cycle is not the only state that is constantly changing and the play will be rewarded for seeing more a 
+7. It will take place inside a house, the design is to have a detailed background picture for a couple of screens depending on the places in the house fitting the core of the game (for a better visual understanding see background in Shin chan: Shiro and the Coal Town).
+8. The outcome will depend on the attention of the player, and the day cycle is not the only state that is constantly changing and the play will be rewarded for seeing more the hard job of being a man's best friend.
+
+## Games Survey
+After searching google play store and google web with the expression "tamagotchi like games"
+most of the games are not from a different view for the player, and another google search with the expression "dog taking care of owner game" the result only showed games with titles variation of taking care of a dog. 
+
+<img width="522" height="770" alt="image" src="https://github.com/user-attachments/assets/de9e3b50-2103-430a-9a56-8b7c7193ac52" />
+
+<img width="527" height="912" alt="image" src="https://github.com/user-attachments/assets/4b216fcd-ef2c-4f4e-b3cf-175f638a22ea" />
+
+
+Only changing the creature you are taking care of (Pou, My forever tamagotchi, nintendogs, neopets), and that will be the way Inumamotchi is unique and original, adding a witty element with implicit story in the background.
