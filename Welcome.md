@@ -6,6 +6,7 @@ Inspired by the classic Tamagotchi (Literal translation: "Egg watch". tamago "eg
 
 Inumamotchi (Guarding dog. inu "dog", "mamo" shortcut for the verb "to gaurd" plus the wink to the inspiration), is 2D isometric game that have you taking the role of a dog taking care of his owner from the dog's view and understanding which could lead for cheeky misunderstandings between them and even learn more about the owner.
 
+<img width="1408" height="768" alt="Gemini_Generated_Image_a8olza8olza8olza" src="https://github.com/user-attachments/assets/0a37129b-5cd3-4f9b-b741-0458b06f92d1" />
 
 ## Core Concepts
 1. It is a single player game that intended for every age, skill and your gamer exp level.
